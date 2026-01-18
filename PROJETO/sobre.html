@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="sobre.css">
+</head>
+<body>
+    <!-- Header fixo no topo com navegação principal -->
+<header class="header">
+    <div class="container header-content">
+        <!-- Logo da loja -->
+        <h1 class="logo">TopClick</h1>
+
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+</header>
+
+
+
+    <!--    botao voltar -->
+     <script>
+function voltarPagina() {
+  window.history.back();
+}
+</script>
+
+    <!-- cabecalho -->
+    <button class="btn-voltar" onclick="voltarPagina()">
+  ⬅ Voltar
+</button>
+    <section class="contato">
+  <div class="contato-container">
+    <h2>Entre em Contato</h2>
+    <p>Cadastre-se e envie sua mensagem. Retornaremos o mais breve possível.</p>
+
+    <form action="mailto:seuemail@email.com" method="post" enctype="text/plain">
+      <div class="campo">
+        <label>Nome</label>
+        <input type="text" name="Nome" placeholder="Seu nome" required>
+      </div>
+
+      <div class="campo">
+        <label>E-mail</label>
+        <input type="email" name="Email" placeholder="Seu e-mail" required>
+      </div>
+
+      <div class="campo">
+        <label>Mensagem</label>
+        <textarea name="Mensagem" placeholder="Digite sua mensagem" required></textarea>
+      </div>
+
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
